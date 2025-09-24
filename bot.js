@@ -1,7 +1,7 @@
 // index.js
 const { Client, GatewayIntentBits, PermissionsBitField } = require('discord.js');
 
-const TOKEN = 'MTQyMDE5OTA1NTU3Mjg2MTA0MQ.GHIj9b.-yxTo0_8pqrhFtlt9HpHzdywdMz92vtMcnjO8c'; // put your bot token here (never share it)
+const TOKEN = 'MTQyMDE5OTA1NTU3Mjg2MTA0MQ.Gsb2_8.nyfFEMuaFHfiZ4Xrhqzwdh69UF9fiMSTh4Z79c'; // put your bot token here (never share it)
 const PREFIX = '!';
 
 const client = new Client({
